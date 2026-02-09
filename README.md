@@ -23,7 +23,6 @@
 - [Deployment](#deployment)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
-- [License](#license)
 
 ---
 
@@ -1158,7 +1157,7 @@ Contributions are welcome! Please follow these guidelines:
 
 ## 👥 Authors
 
-- **HUSNA QASIM** - *Initial work* - [@Hq_ansari](https://github.com/yourusername)
+- **HUSNA QASIM** - *Initial work* - [@Hqansari](https://github.com/Hqansari)
 
 ---
 
